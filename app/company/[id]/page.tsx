@@ -6,7 +6,7 @@ import { useAuth } from "@/app/context/AuthContext";
 import { useParams } from "next/navigation";
 
 export default function TokenDashboard() {
-  const { id } = useParams();
+  const { id } = useParams() ;
   const { user } = useAuth();
   const today = new Date().toISOString().split("T")[0];
   
